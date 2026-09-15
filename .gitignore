@@ -1,0 +1,38 @@
+# Python virtual environment
+backend/.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local model/cache files
+.cache/
+
+# Test, coverage, and build artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+dist/
+build/
+*.egg-info/
+
+# Local database and notebook artifacts
+*.sqlite3
+*.db
+.ipynb_checkpoints/
+

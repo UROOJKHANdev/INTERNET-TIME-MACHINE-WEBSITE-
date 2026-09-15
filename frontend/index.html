@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Internet Time Machine: explore digital life across history and imagined futures." />
+  <title>The Internet Time Machine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/era-scenes.css" />
+  <link rel="stylesheet" href="css/visual-gallery.css" />
+  <style>.visual-modal[hidden]{display:none!important}</style>
+</head>
+<body data-era="2020">
+  <div class="site-noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="The Internet Time Machine home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>THE INTERNET<br><b>TIME MACHINE</b></span>
+    </a>
+    <nav class="topnav" aria-label="Primary navigation">
+      <a href="#archive">The archive</a>
+      <a href="#how-it-works">How it works</a>
+    </nav>
+    <button class="nav-cta" data-action="enter">Enter the machine <span>↗</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A living archive of digital life</p>
+        <h1>Travel through<br><em>the connected age.</em></h1>
+        <p class="hero-lede">Explore the technologies, rituals, and cultural shifts that shaped our online lives, then step into futures that have not happened yet.</p>
+        <div class="hero-actions">
+          <button class="primary-button" data-action="enter">Enter the time machine <span>→</span></button>
+          <a class="text-link" href="#archive">Browse the archive <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-console reveal reveal-delay" aria-label="Current time machine readout">
+        <div class="console-top"><span>TM / SYSTEM 04</span><span class="status"><i></i> LIVE ARCHIVE</span></div>
+        <div class="console-orbit"><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-core"><span>NOW</span><strong>2020</strong></div></div>
+        <div class="console-readout"><span>Current coordinates</span><strong id="hero-era-label">The Networked Present</strong><small id="hero-era-subtitle">The internet is no longer a place. It is the air around us.</small></div>
+      </div>
+    </section>
+
+    <section class="timeline-section section-wrap" id="archive">
+      <div class="section-heading reveal"><div><p class="eyebrow">01 / Select a coordinate</p><h2>Find your way<br><em>through time.</em></h2></div><p class="section-note">Each coordinate opens a different version of digital life. Select one to recalibrate the museum.</p></div>
+      <div class="timeline-wrap reveal">
+        <div class="timeline-line" aria-hidden="true"><span id="timeline-progress"></span></div>
+        <div class="timeline" role="tablist" aria-label="Internet eras">
+          <button class="era-node" data-year="1990" role="tab"><span class="node-dot"></span><strong>1990</strong><small>THE ORIGIN</small></button>
+          <button class="era-node" data-year="2000" role="tab"><span class="node-dot"></span><strong>2000</strong><small>THE BOOM</small></button>
+          <button class="era-node" data-year="2010" role="tab"><span class="node-dot"></span><strong>2010</strong><small>THE SOCIAL WEB</small></button>
+          <button class="era-node active" data-year="2020" role="tab" aria-selected="true"><span class="node-dot"></span><strong>2020</strong><small>THE EVERYWHERE WEB</small></button>
+          <button class="era-node future" data-year="2030" role="tab"><span class="node-dot"></span><strong>2030</strong><small>FUTURE SIMULATION</small></button>
+          <button class="era-node future" data-year="2050" role="tab"><span class="node-dot"></span><strong>2050</strong><small>FUTURE SIMULATION</small></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="explorer section-wrap" id="explore">
+      <div class="explorer-header reveal"><div><p class="eyebrow"><span class="eyebrow-dot"></span> Now exploring <span class="eyebrow-year" id="selected-year">2020</span></p><h2 id="era-title">The Networked Present</h2><p id="era-description">Our devices became extensions of ourselves. Connection moved from something we visited to something that followed us everywhere.</p></div><div class="simulation-badge" id="simulation-badge" hidden><span>✦</span> AI-GENERATED SPECULATION</div></div>
+      <div class="category-layout">
+        <aside class="category-rail reveal" aria-label="Explore categories"><p class="rail-label">Explore the archive</p><div id="category-list"></div><div class="rail-foot"><span id="record-count">11</span> records indexed</div></aside>
+        <div class="category-detail reveal reveal-delay" id="category-detail"></div>
+      </div>
+    </section>
+
+    <section class="how-section section-wrap" id="how-it-works">
+      <div class="how-intro reveal"><p class="eyebrow">02 / About the archive</p><h2>A museum that<br><em>moves with you.</em></h2></div>
+      <div class="how-grid"><article class="how-card reveal"><span class="card-number">01</span><h3>Choose a year</h3><p>Jump between six coordinates spanning the birth of the public web to imagined worlds beyond the present.</p></article><article class="how-card reveal reveal-delay"><span class="card-number">02</span><h3>Open a lens</h3><p>Every era is organized into the parts of life that technology touches: from fashion to education to daily rituals.</p></article><article class="how-card reveal reveal-delay-2"><span class="card-number">03</span><h3>Ask the guide</h3><p>Need a little context? The compact AI guide knows where you are in the archive and can help you orient yourself.</p></article></div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><div class="footer-brand"><span class="brand-mark"><span></span><span></span><span></span></span><span>THE INTERNET<br><b>TIME MACHINE</b></span></div><p>Explore the digital past.<br>Experience possible futures.</p><span class="footer-index">ARCHIVE / 001 — 006</span></footer>
+
+  <button class="chat-launcher" id="chat-launcher" aria-label="Open AI help assistant"><span class="spark">✦</span><span>ASK AI</span></button>
+  <div class="visual-modal" id="visual-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-card"><button class="modal-close" id="modal-close" aria-label="Close visual detail">×</button><img id="modal-image" alt=""><div class="modal-content"><span id="modal-meta"></span><h2 id="modal-title"></h2><p id="modal-copy"></p></div></div></div>
+  <aside class="chat-panel" id="chat-panel" aria-label="AI help assistant" aria-hidden="true"><div class="chat-header"><div><p>THE INTERNET TIME MACHINE</p><strong>Digital Time Machine Guide</strong></div><div class="chat-tools"><button id="history-button" title="Conversation history">History</button><button id="new-chat-button" title="New conversation">New</button><button id="close-chat" aria-label="Close assistant">×</button></div></div><div class="chat-context" id="chat-context">Exploring <b>2020</b> / <b>Daily Life</b></div><div class="chat-body" id="chat-body"><div class="message assistant"><span class="message-label">GUIDE</span><p>Welcome to the archive. Ask me about what you're seeing in the current era.</p></div><div class="quick-prompts"><button>What am I seeing?</button><button>Explain this era simply</button></div></div><div class="history-panel" id="history-panel" hidden><div class="history-title">RECENT CONVERSATIONS</div><div id="history-list"><p>No conversations yet.</p></div></div><form class="chat-form" id="chat-form"><input id="chat-input" type="text" placeholder="Ask about this era..." autocomplete="off" /><button type="submit" aria-label="Send message">↑</button></form></aside>
+  <script src="js/app.js"></script>
+</body>
+</html>
