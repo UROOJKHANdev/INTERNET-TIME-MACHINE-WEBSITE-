@@ -24,12 +24,16 @@ class ArchiveInventoryTests(unittest.TestCase):
         placeholders = {"Daily Life", "Digital Culture", "Online Services"}
         rows = [row for row in DATA["eras"] if row["category"] in placeholders]
         self.assertEqual(len(rows), 18)
-        self.assertTrue(all(row["content_status"] == "generic-placeholder-generated-by-frontend" for row in rows))
+        self.assertTrue(all(row["content_origin"] == "generic-frontend-fallback" for row in rows))
 
     def test_duplicate_record_is_rejected(self):
         altered = dict(DATA)
         altered["eras"] = DATA["eras"] + [DATA["eras"][0]]
         self.assertTrue(any("expected 66" in error or "duplicate" in error for error in MODULE.validate(altered)))
+
+    def test_historical_copy_is_not_mislabeled_as_verified_research(self):
+        historical = [row for row in DATA["eras"] if row["year"] < 2030]
+        self.assertTrue(all(row["content_status"] != "verified-historical-claim" for row in historical))
 
 
 if __name__ == "__main__":
