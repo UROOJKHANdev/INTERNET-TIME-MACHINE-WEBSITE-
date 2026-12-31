@@ -1,6 +1,26 @@
 ---
 name: internet-time-machine
 description: Explore and explain the history of the Internet, computing, communication, mobile technology, entertainment, fashion, education, and digital life; compare historical eras; and create clearly labeled, evidence-aware future scenarios. Use when a user asks about how connected life changed over time, wants an era comparison, or wants a sourced technology timeline.
+summary: Evidence-aware technology history, era comparisons, and clearly labeled future scenarios.
+version: "1.0.0"
+tags:
+  - technology
+  - history
+  - education
+  - research
+keywords:
+  - internet history
+  - technology timeline
+  - era comparison
+  - digital culture
+  - Pakistan technology history
+  - future technology scenarios
+use_cases:
+  - Compare how the Internet changed between two decades.
+  - Build a sourced timeline of mobile network milestones in Pakistan.
+  - Explain the difference between the Internet and the World Wide Web.
+  - Create a classroom-friendly summary of computing history.
+  - Explore plausible 2030 and 2050 technology scenarios.
 ---
 
 # Internet Time Machine
