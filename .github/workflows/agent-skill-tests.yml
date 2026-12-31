@@ -22,3 +22,11 @@ jobs:
           python-version: "3.11"
       - name: Run all skill tests
         run: python -m unittest discover -s agent-skill/tests -v
+      - name: Validate and build Agensi ZIP
+        run: python agent-skill/scripts/package_skill.py
+      - name: Upload packaged skill
+        uses: actions/upload-artifact@v4
+        with:
+          name: internet-time-machine-skill
+          path: agent-skill/dist/internet-time-machine.zip
+          if-no-files-found: error
