@@ -30,10 +30,20 @@ def read_frontmatter(path: Path) -> tuple[dict[str, str], list[str]]:
         return {}, ["SKILL.md frontmatter closing delimiter is missing"]
     block = content[4:end]
     fields: dict[str, str] = {}
+    active_list_key: str | None = None
     for line in block.splitlines():
-        if line and not line[0].isspace() and ":" in line:
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if line[0].isspace() and active_list_key and line.lstrip().startswith("- "):
+            item = line.lstrip()[2:].strip().strip('"').strip("'")
+            fields[active_list_key] = (fields[active_list_key] + " " + item).strip()
+            continue
+        if not line[0].isspace() and ":" in line:
             key, value = line.split(":", 1)
-            fields[key.strip()] = value.strip().strip('"').strip("'")
+            key = key.strip()
+            value = value.strip().strip('"').strip("'")
+            fields[key] = value
+            active_list_key = key if not value else None
     for key in ("name", "description", "summary", "version", "tags", "keywords", "use_cases"):
         if key not in fields or not fields[key]:
             errors.append(f"missing required Agensi listing metadata: {key}")
@@ -47,7 +57,6 @@ def read_frontmatter(path: Path) -> tuple[dict[str, str], list[str]]:
     if len(fields.get("summary", "")) > 300:
         errors.append("summary exceeds 300 characters")
     return fields, errors
-
 
 def collect_files() -> list[Path]:
     files = [SKILL_DIR / "SKILL.md"]
