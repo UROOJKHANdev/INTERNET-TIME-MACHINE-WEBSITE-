@@ -20,5 +20,5 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Run comparison helper tests
+      - name: Run all skill tests
         run: python -m unittest discover -s agent-skill/tests -v
