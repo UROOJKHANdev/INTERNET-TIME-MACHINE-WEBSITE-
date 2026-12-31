@@ -1,0 +1,24 @@
+name: Agent skill tests
+
+on:
+  push:
+    paths:
+      - "agent-skill/**"
+      - ".github/workflows/agent-skill-tests.yml"
+  pull_request:
+    paths:
+      - "agent-skill/**"
+      - ".github/workflows/agent-skill-tests.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run comparison helper tests
+        run: python -m unittest discover -s agent-skill/tests -v
