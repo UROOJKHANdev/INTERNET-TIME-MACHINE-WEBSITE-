@@ -43,9 +43,10 @@ def validate(data: dict) -> list[str]:
             errors.append(f"{key}: incorrect era_type for year")
         if record.get("year") >= 2030 and record.get("content_status") != "explicitly-speculative":
             errors.append(f"{key}: future records must be marked explicitly-speculative")
-        if record.get("category") in PLACEHOLDERS:
-            if record.get("content_status") != "generic-placeholder-generated-by-frontend":
-                errors.append(f"{key}: placeholder category must remain marked as generic fallback")
+        if record.get("category") in PLACEHOLDERS and record.get("content_origin") != "generic-frontend-fallback":
+            errors.append(f"{key}: placeholder category must be marked as generic frontend fallback")
+        if record.get("category") not in PLACEHOLDERS and record.get("content_origin") != "frontend-eraData":
+            errors.append(f"{key}: expected content from frontend eraData")
     if len(seen) != 66:
         errors.append(f"expected all 66 year/category combinations, found {len(seen)}")
     return errors
