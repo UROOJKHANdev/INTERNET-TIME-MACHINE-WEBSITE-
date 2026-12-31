@@ -8,6 +8,20 @@ The frontend is the main product. The compact AI assistant is a contextual guide
 
 - `frontend/`: framework-free responsive website with era transformations, category exploration, and the compact assistant UI.
 - `backend/`: FastAPI service with in-memory conversation storage and a real Hugging Face Transformer model.
+- `agent-skill/`: a separate, research-backed AI-agent skill with historical references, Pakistan-focused research, comparison templates, and helper scripts.
+
+## Agent skill
+
+The agent skill is developed independently from the website so the original web experience remains intact. Start with [the skill instructions](agent-skill/SKILL.md) and [the skill README](agent-skill/README.md).
+
+The research corpus distinguishes the Internet from the Web, separates technical milestones from mass adoption, records sources, and labels 2030/2050 content as speculative scenarios. It includes an initial global milestones reference and a Pakistan digital-history reference. These documents are a growing research base, not an exhaustive encyclopedia or a guarantee of perfect accuracy.
+
+Run the helper and its tests from the repository root:
+
+```bash
+python agent-skill/scripts/compare_eras.py 1990 2020 --topic Internet --region Pakistan
+python -m unittest discover -s agent-skill/tests -v
+```
 
 ## Run the app
 
@@ -49,6 +63,12 @@ The frontend defaults to `http://127.0.0.1:8000`. To point it elsewhere, define 
 Conversation data is held in a Python dictionary and disappears when the backend restarts. No permanent database is used.
 
 ## Testing
+
+Agent skill helper tests:
+
+```bash
+python -m unittest discover -s agent-skill/tests -v
+```
 
 Backend smoke checks:
 
