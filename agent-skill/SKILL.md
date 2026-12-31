@@ -41,9 +41,9 @@ Consult the relevant reference before answering:
 - `references/source-register.md`: source catalogue and source-use rules.
 - `references/future-scenarios.md`: responsible future-scenario method.
 - `templates/era-comparison.md`: consistent comparison output.
-- `scripts/compare_eras.py`: deterministic comparison-request formatter.
+- `references/website-content-inventory.md`: audit of the current frontend's actual coverage and known content gaps.\n- `references/archive-content-data-contract.md`: data fields and rules for future archive expansion.\n- `data/archive-content.json`: structured extract of all 66 year/category combinations currently displayed by the website, with provenance/status labels.\n- `scripts/compare_eras.py`: deterministic comparison-request formatter.\n- `scripts/validate_archive.py`: validates the extracted website inventory.
 
-These references are a starting corpus. They are not exhaustive and must not be treated as proof for claims they do not explicitly support.
+Before using the original website strings, inspect `references/website-content-inventory.md` and `data/archive-content.json`. The extract is product copy, not independently verified history. Daily Life, Digital Culture, and Online Services currently use generic fallback labels, not year-specific historical content. Treat 2030 and 2050 as speculative scenarios only.\n\nThese references are a starting corpus. They are not exhaustive and must not be treated as proof for claims they do not explicitly support.
 
 ## Evidence and accuracy rules
 
