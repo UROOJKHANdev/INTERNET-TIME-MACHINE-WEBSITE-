@@ -37,7 +37,7 @@ From the repository root:
 
 ```bash
 python agent-skill/scripts/compare_eras.py 1990 2020 --topic Internet --region Pakistan
-python -m unittest discover -s agent-skill/tests -v
+python -m unittest discover -s agent-skill/tests -v\npython agent-skill/scripts/validate_archive.py
 ```
 
 ## Current development status
