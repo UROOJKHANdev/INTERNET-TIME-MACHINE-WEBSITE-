@@ -13,9 +13,15 @@ An evidence-aware AI-agent skill for exploring the history of the Internet and c
 ## Package contents
 
 - `SKILL.md`: agent instructions, activation description, workflows, accuracy rules, and limitations.
-- `references/`: background research, source register, and scenario methodology.
-- `templates/`: reusable output formats.
-- `scripts/`: small deterministic helper utilities.
+- `references/historical-foundations.md`: Internet and Web history.
+- `references/global-milestones.md`: selected global computing, Web, mobile, and Wi-Fi milestones.
+- `references/pakistan-digital-history.md`: sourced Pakistan connectivity and telecom timeline.
+- `references/research-method.md`: source hierarchy, claim-level verification, and open research questions.
+- `references/source-register.md`: source catalogue.
+- `references/future-scenarios.md`: scenario-writing method for 2030 and 2050.
+- `templates/era-comparison.md`: reusable comparison format.
+- `scripts/compare_eras.py`: deterministic comparison-request formatter.
+- `tests/test_compare_eras.py`: helper tests.
 
 ## Important distinction
 
@@ -23,8 +29,17 @@ The original website is an interactive digital museum. This skill is a separate 
 
 ## Accuracy policy
 
-The project does not promise perfect or exhaustive coverage. Claims should be traceable to reliable sources. Dates must specify what happened, statistics must specify their scope and measurement, and uncertain or disputed claims must be labeled. Future content is scenario analysis, not prediction.
+The project does not promise perfect or exhaustive coverage. Claims should be traceable to reliable sources. Dates must specify what happened, statistics must specify their scope and measurement, and uncertain or disputed claims must be labeled. Future content is scenario analysis, not prediction. The source register is a research aid, not a substitute for checking the source itself.
+
+## Run locally
+
+From the repository root:
+
+```bash
+python agent-skill/scripts/compare_eras.py 1990 2020 --topic Internet --region Pakistan
+python -m unittest discover -s agent-skill/tests -v
+```
 
 ## Current development status
 
-This is the initial skill foundation. The research corpus will be expanded topic by topic and reviewed before it is treated as complete. Agensi-specific packaging or tool-call conventions should be confirmed against current official documentation and the marketplace's response before a marketplace submission is prepared.
+This is an expanding research corpus, not a finished or exhaustive encyclopedia. Topic coverage, source verification, and tests should grow together. Agensi-specific packaging or tool-call conventions must be checked against current official documentation before preparing any marketplace-specific package.
