@@ -31,6 +31,20 @@ The core archive covers 1990, 2000, 2010, and 2020, with earlier milestones when
 - Privacy, security, accessibility, inclusion, and the digital divide
 - Regional differences, including South Asia and Pakistan where evidence is available
 
+## Bundled references
+
+Consult the relevant reference before answering:
+- `references/historical-foundations.md`: Internet and Web foundations.
+- `references/global-milestones.md`: selected global technology milestones.
+- `references/pakistan-digital-history.md`: Pakistan's connectivity and telecommunications history.
+- `references/research-method.md`: evidence hierarchy, claim records, and research gaps.
+- `references/source-register.md`: source catalogue and source-use rules.
+- `references/future-scenarios.md`: responsible future-scenario method.
+- `templates/era-comparison.md`: consistent comparison output.
+- `scripts/compare_eras.py`: deterministic comparison-request formatter.
+
+These references are a starting corpus. They are not exhaustive and must not be treated as proof for claims they do not explicitly support.
+
 ## Evidence and accuracy rules
 
 1. Distinguish the Internet from the World Wide Web. They are related but not interchangeable.
@@ -45,6 +59,9 @@ The core archive covers 1990, 2000, 2010, and 2020, with earlier milestones when
 10. Avoid implying that one country, company, or demographic represents the whole world. Note regional variation and unequal access.
 11. Do not copy long passages from sources. Paraphrase in original language and quote only short fragments when necessary.
 12. Never claim the archive is exhaustive or perfectly accurate. Explain limitations honestly.
+13. Record the event date separately from the source publication date.
+14. A standard's approval is not the same as commercial deployment; deployment is not the same as mass adoption.
+15. Treat subscription counts, unique users, coverage, household access, and individual Internet use as different measurements.
 
 ## Historical versus future content
 
@@ -58,11 +75,12 @@ The core archive covers 1990, 2000, 2010, and 2020, with earlier milestones when
 
 ### For a factual question
 1. Identify the technology, date range, geography, and level of detail requested.
-2. Check the reference documents for a starting point.
-3. Verify important dates and numbers against reliable sources.
+2. Check the relevant bundled reference documents for a starting point.
+3. Verify important dates and numbers against reliable sources when research tools are available.
 4. Explain the development in chronological order.
 5. Distinguish the technical milestone from public adoption and everyday impact.
 6. Provide source links and uncertainty notes.
+7. If current external research is unavailable, state that limitation rather than implying live verification.
 
 ### For an era comparison
 1. Confirm the years and topic.
